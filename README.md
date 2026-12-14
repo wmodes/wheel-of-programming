@@ -25,6 +25,9 @@ may not work).
 
 `img/Machine gif.psd` is the layered source for the wheel animation, `img/wheel-of-chance.gif`.
 
+`graphic-design/` holds design graphics that the page itself does not load, such as
+`form-header.png`, the 1600×400 header for the Bad Idea Submission form.
+
 When loaded directly on modes.io (not inside a frame), the page sends visitors to its
 portfolio post, which shows it in a frame.
 
