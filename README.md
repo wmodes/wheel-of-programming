@@ -11,7 +11,7 @@ programming ideas, each with a big idea, open questions, and a difficulty rating
 or [wmodes.github.io/wheel-of-programming](https://wmodes.github.io/wheel-of-programming/).
 
 Got a terrible idea for a project? Add it to the Wheel through the
-[Bad Idea Submission form](https://forms.gle/2MtdNPoKFh7HpX4A9).
+[Bad Idea Submission form](https://docs.google.com/forms/d/1qIdzqJj_wfEEYhYSB69RfT_kKuQ1sQpOYyfjKW_rgO8/viewform).
 
 Created by Wes Modes. Illustration by SL Benz.
 

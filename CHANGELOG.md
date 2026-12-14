@@ -3,7 +3,11 @@
 All notable changes to the Wheel of Programming Chance are recorded here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [1.1] - 2026-12-14
+
+### Fixed
+- The Bad Idea Submission link pointed at a form that no longer exists (it lived in a
+  closed UCSC account); it now points at the new form.
 
 ### Added
 - `graphic-design/form-header.png`: header image for the new Bad Idea Submission form.
