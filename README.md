@@ -7,7 +7,7 @@ You swear your commitment to abide by the Wheel's decision, fill out a mock inta
 project at your level from a database of bad, outrageous, interesting and challenging
 programming ideas, each with a big idea, open questions, and a difficulty rating.
 
-**Try it:** [modes.io/wheel-of-programming](https://modes.io/wheel-of-programming/)
+**Try it:** [modes.io/interactive/wheel-of-programming](https://modes.io/interactive/wheel-of-programming/)
 or [wmodes.github.io/wheel-of-programming](https://wmodes.github.io/wheel-of-programming/).
 
 Got a terrible idea for a project? Add it to the Wheel through the
@@ -28,10 +28,9 @@ may not work).
 `graphic-design/` holds design graphics that the page itself does not load, such as
 `form-header.png`, the 1600×400 header for the Bad Idea Submission form.
 
-When loaded directly on modes.io (not inside a frame), the page sends visitors to its
-portfolio post, which shows it in a frame.
-
 ## Where it is published
+
+Its portfolio post is [modes.io/wheel-of-programming](https://modes.io/wheel-of-programming/).
 
 This repo is a piece on the [modes.io interactive shelf](https://github.com/wmodes/interactive),
 served at `https://modes.io/interactive/wheel-of-programming/`. The shelf pins a release tag
